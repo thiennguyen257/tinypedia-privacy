@@ -62,6 +62,7 @@ Update `terms.html` before releasing a version that adds paid content or in-app 
 | 2026-11-05 | English first on all three pages (`lang="en"`, the English section, title, header and language switch before the Vietnamese), ahead of an English-first app; the texts unchanged |
 | 2026-11-05 | The English name **Tinypedia: Little Explorer** (the app's `appTitle` in English) in the titles, headers, footers and English sections; the English sections name the Google Play title once; the Vietnamese sections keep **Tinypedia: Bé Khám Phá** |
 | 2026-11-09 | For the English update (1.1.0): the kept list gains "the language chosen with the flag button (English or Vietnamese)" (en and vi), and its opening line names the chosen language; still kept on the device only, nothing collected or shared |
+| 2026-11-23 | For the maths village update (1.2.0): the kept list gains "the step being played and the stars earned at each stall of My Village" (en; vi: "Làng của bé"); still kept on the device only, nothing collected or shared |
 
 ## Contact
 
