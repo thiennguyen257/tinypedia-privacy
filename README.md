@@ -63,7 +63,7 @@ Update `terms.html` before releasing a version that adds paid content or in-app 
 | 2026-11-05 | The English name **Tinypedia: Little Explorer** (the app's `appTitle` in English) in the titles, headers, footers and English sections; the English sections name the Google Play title once; the Vietnamese sections keep **Tinypedia: Bé Khám Phá** |
 | 2026-11-09 | For the English update (1.1.0): the kept list gains "the language chosen with the flag button (English or Vietnamese)" (en and vi), and its opening line names the chosen language; still kept on the device only, nothing collected or shared |
 | 2026-12-01 | For the maths village update (1.2.0): the kept list gains "the step being played and the stars earned at each stall of My Village" (en; vi: "Làng của bé"); still kept on the device only, nothing collected or shared |
-| 2026-12-03 | For the update with My Village and the Number garden (1.3.0, replacing 1.2.0 in review): the kept list gains "how many petals each number's bed has in the Number garden" (en; vi: "Vườn số"); still kept on the device only, nothing collected or shared. `credits.html` lists the CC BY photos of the new Home screenshots (goldfish, zebra, ring-tailed lemur in; turkey, giraffe out) |
+| 2026-12-03 | For the update with My Village and the Number garden (1.3.0, replacing 1.2.0 in review): the kept list gains "how many petals each number's bed has in the Number garden" (en; vi: "Vườn số"); still kept on the device only, nothing collected or shared. `credits.html` follows the screenshots retaken at 1080 x 2160 (eight per set): CC BY only on Home (duck, horse, tiger; the English set also goldfish, zebra) and the pack (tomato, carrot); turkey, giraffe, kangaroo, goose out |
 
 ## Contact
 
